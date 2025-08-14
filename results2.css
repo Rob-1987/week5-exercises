@@ -1,0 +1,115 @@
+body {
+  background: #f5f7ff;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.results-container {
+  background: #fff;
+  border-radius: 32px;
+  box-shadow: 0 8px 32px rgba(60, 80, 180, 0.12);
+  display: flex;
+  padding: 40px 32px;
+  gap: 48px;
+  max-width: 700px;
+}
+
+.score-section {
+  background: linear-gradient(180deg, #7857ff 0%, #2e2be9 100%);
+  color: #fff;
+  border-radius: 24px;
+  padding: 32px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 220px;
+}
+
+.score-circle {
+  background: linear-gradient(180deg, #4e21ca 0%, #2421ca 100%);
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.score-main {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.score-of {
+  font-size: 16px;
+  opacity: 0.7;
+}
+
+.score-feedback h2 {
+  margin: 0 0 8px 0;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.score-feedback p {
+  margin: 0;
+  font-size: 16px;
+  opacity: 0.85;
+  text-align: center;
+}
+
+.summary-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-width: 220px;
+}
+
+.summary-section h3 {
+  margin-bottom: 16px;
+  font-size: 20px;
+  color: #303b5a;
+}
+
+.summary-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px 0;
+}
+
+.summary-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: #f3f4fa;
+  font-size: 16px;
+}
+.label.reaction { color: #ff6b6b; }
+.label.memory { color: #ffb21e; }
+.label.verbal { color: #00bb8f; }
+.label.visual { color: #1125d6; }
+
+.continue-btn {
+  width: 100%;
+  padding: 14px 0;
+  background: linear-gradient(90deg, #7857ff 0%, #2e2be9 100%);
+  color: #fff;
+  border: none;
+  border-radius: 32px;
+  font-size: 22px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.continue-btn:hover {
+  background: linear-gradient(90deg, #2e2be9 0%, #7857ff 100%);
+}
